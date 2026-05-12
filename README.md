@@ -1,2 +1,5 @@
 # CLASE-5
-LUNES 11 DE MAYODE 2026
+LUNES 11 DE MAYO DE 2026
+Este script de Python automatiza el cálculo de promedios académicos mediante un flujo estructurado de entrada, conversión y procesamiento de datos. Utiliza la función input() para capturar las calificaciones del usuario, las cuales son transformadas de texto a números decimales mediante float() para permitir operaciones aritméticas precisas. El núcleo del procesamiento aplica el promedio aritmético, utilizando paréntesis para garantizar la prioridad de la suma sobre la división, obteniendo así un resultado estadístico exacto que se almacena en una variable dedicada.
+
+La fase final del programa gestiona la toma de decisiones y la presentación de resultados mediante estructuras de control y formateo avanzado. Emplea un bloque lógico if-elif-else que evalúa el promedio obtenido para asignar un estado académico (Aprobado, Supletorio o Reprobado) según umbrales predefinidos. Para la salida de datos, el script utiliza f-strings con el especificador .2f, lo que garantiza que el promedio se visualice con solo dos decimales, proporcionando una interfaz de consola limpia, profesional y fácil de interpretar para el usuario final.
